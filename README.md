@@ -1,12 +1,10 @@
 # ChillChain
 
-ChillChain is an open-source cold-chain logistics platform that connects farmers/customers, storage vendors, and delivery partners while tracking temperature end-to-end.
+ChillChain is a cold-chain logistics platform that connects farmers/customers, storage vendors, and delivery partners while tracking temperature end-to-end.
 
-It includes a Flutter application (mobile/web/desktop) and a Node.js API service. This README focuses on explaining what the project is, how it works at a high level, and where to learn more.
+It includes a Flutter application (mobile/web/desktop) and a Node.js API service. 
 
 ## Live Demo
-
-The live demo will be added soon.
 - Live link: [Coming soon](#)
 
 ## Problem & Solution
@@ -47,13 +45,6 @@ Refer to:
 - Cool (≈ 8°C to 15°C): fruits, vegetables, chocolate
 - Ambient (≈ 15°C to 25°C): insulated but not actively cooled
 
-## Screenshots
-
-Add screenshots or GIFs of key flows here.
-- Vendor Dashboard
-- Facility Details & Compartments
-- Booking Flow
-- Order Tracking with Temperature Logs
 
 ## Project Layout (high level)
 
@@ -64,17 +55,3 @@ API_DOCUMENTATION.md     # API reference
 *.postman_collection.json# Postman tests
 ```
 
-## Roadmap (excerpt)
-
-- Live demo deployment and public link
-- Role-based access refinements and auditing
-- Additional analytics and reporting for vendors
-- Improved alerting and SLA breach workflows
-
-## Contributing
-
-Contributions are welcome! Please open an issue to discuss improvements or bugs before submitting a PR.
-
-## License
-
-MIT. See `LICENSE`.
